@@ -2,11 +2,9 @@
 
 :root {
   --pf-bg: #060a24;
-  --pf-royal: #162780;
-  --pf-cyan: #62f2ff;
-  --pf-blue: #3b82f6;
-  --font-display: "Space Grotesk", system-ui, sans-serif;
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --pf-royal: #3150ff;
+  --pf-cyan: #67eef9;
+  --font-mona: "Mona Sans", sans-serif;
 }
 
 html {
@@ -16,10 +14,14 @@ html {
 body {
   background-color: var(--pf-bg);
   color: #f4f7ff;
-  font-family: var(--font-sans);
+  font-family: var(--font-mona);
   overflow-x: hidden;
 }
 
+h1,
+h2,
+h3,
+h4,
 .font-tech {
-  font-family: var(--font-display);
+  font-family: var(--font-mona);
 }
