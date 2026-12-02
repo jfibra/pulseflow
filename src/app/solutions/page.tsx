@@ -35,47 +35,53 @@ const SOLUTIONS = [
 
 export default function SolutionsPage() {
   return (
-    <div className="py-20">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#22D3EE]">
-          By Department
-        </span>
-        <h1 className="mt-2 font-tech text-4xl font-bold text-white sm:text-5xl">
-          Built for Every High-Velocity Team
-        </h1>
-
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
-          {SOLUTIONS.map((s) => (
-            <div
-              key={s.team}
-              className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#121216] p-8"
-            >
-              <div>
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold uppercase tracking-widest text-[#6366F1]">
-                    {s.team}
-                  </span>
-                  <span className="rounded-full bg-[#22D3EE]/10 px-3 py-1 text-xs font-semibold text-[#22D3EE]">
-                    {s.metric}
-                  </span>
-                </div>
-                <h2 className="mt-4 font-tech text-2xl font-bold text-white">
-                  {s.headline}
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-                  {s.desc}
-                </p>
-              </div>
-              <Link
-                href="/contact"
-                className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-[#22D3EE] hover:underline"
-              >
-                See {s.team} Playbook <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
-            </div>
-          ))}
+    <div>
+      <section className="bg-gradient-to-b from-[#060A24] to-[#13226B] py-16 text-white">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#67EEF9]">
+            By Department
+          </span>
+          <h1 className="mt-2 font-tech text-4xl font-bold sm:text-5xl">
+            Built for Every High-Velocity Team
+          </h1>
         </div>
-      </div>
+      </section>
+
+      <section className="bg-white py-16 text-[#0B1120]">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-6 md:grid-cols-2">
+            {SOLUTIONS.map((s) => (
+              <div
+                key={s.team}
+                className="flex flex-col justify-between rounded-md border border-slate-200 bg-[#F8FAFC] p-8 transition hover:border-[#3150FF] hover:bg-white hover:shadow-md"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold uppercase tracking-widest text-[#3150FF]">
+                      {s.team}
+                    </span>
+                    <span className="rounded-xs bg-[#3150FF]/10 px-3 py-1 text-xs font-bold text-[#3150FF]">
+                      {s.metric}
+                    </span>
+                  </div>
+                  <h2 className="mt-4 font-tech text-2xl font-bold text-[#0B1120]">
+                    {s.headline}
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                    {s.desc}
+                  </p>
+                </div>
+                <Link
+                  href="/contact"
+                  className="mt-6 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#3150FF] hover:underline"
+                >
+                  See {s.team} Playbook <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
